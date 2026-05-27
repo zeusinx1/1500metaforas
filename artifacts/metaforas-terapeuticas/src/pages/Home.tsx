@@ -621,51 +621,102 @@ export default function Home() {
       {/* 13. OFFER + 14. GUARANTEE */}
       <section className="py-16 md:py-24 px-5 sm:px-8 lg:px-12" data-testid="section-offer">
         <div className="max-w-4xl mx-auto">
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.97 }}
-            whileInView={{ opacity: 1, scale: 1 }}
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="bg-card rounded-[1.75rem] sm:rounded-[2.5rem] shadow-xl border border-border p-6 sm:p-10 md:p-14 relative overflow-hidden"
+            className="text-center mb-10 md:mb-14"
           >
-            <div className="absolute top-0 left-0 right-0 h-1.5 sm:h-2 bg-gradient-to-r from-primary via-secondary to-accent"></div>
-            
-            <div className="text-center mb-8 md:mb-10">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-3 md:mb-4 leading-snug">Acesse agora sua biblioteca com 1.500 metáforas terapêuticas ilustradas</h2>
-              <p className="text-base sm:text-lg text-muted-foreground">Tudo o que você precisa para tornar suas sessões mais visuais e profundas.</p>
-            </div>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-3 leading-snug">Escolha seu acesso</h2>
+            <p className="text-base sm:text-lg text-muted-foreground">Acesso digital imediato após a compra.</p>
+          </motion.div>
 
-            <div className="bg-muted/30 rounded-xl sm:rounded-2xl p-5 sm:p-8 mb-8 md:mb-10 border border-border/50">
-              <ul className="space-y-3 sm:space-y-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+            {/* CARD BÁSICO */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.05 }}
+              className="bg-card rounded-2xl sm:rounded-3xl border border-border shadow-md p-6 sm:p-8 flex flex-col"
+            >
+              <div className="mb-5">
+                <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">Plano Básico</span>
+                <div className="mt-2 flex items-baseline gap-1">
+                  <span className="text-4xl sm:text-5xl font-serif font-bold text-foreground">R$ 10</span>
+                  <span className="text-muted-foreground text-sm">,00</span>
+                </div>
+                <p className="text-sm text-muted-foreground mt-1">pagamento único</p>
+              </div>
+
+              <ul className="space-y-3 mb-8 flex-grow">
                 {[
                   "1.500 metáforas terapêuticas ilustradas",
-                  "15 volumes temáticos",
-                  "Páginas com história, moral, aplicação e exercício",
-                  "Material em PDF",
-                  "Uso presencial ou online",
+                  "15 volumes temáticos em PDF",
                   "Acesso vitalício",
-                  "3 bônus de aplicação exclusivos"
                 ].map((item, i) => (
-                  <li key={i} className="flex items-center gap-3 text-base sm:text-lg">
-                    <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6 text-primary shrink-0" />
+                  <li key={i} className="flex items-start gap-2.5 text-sm sm:text-base">
+                    <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-primary shrink-0 mt-0.5" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <Button size="lg" variant="outline" className="w-full rounded-full border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all font-semibold">
+                Quero o Plano Básico
+              </Button>
+            </motion.div>
+
+            {/* CARD COMPLETO — destaque */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.12 }}
+              className="bg-primary/5 rounded-2xl sm:rounded-3xl border-2 border-primary shadow-xl p-6 sm:p-8 flex flex-col relative overflow-hidden"
+            >
+              <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary via-secondary to-accent"></div>
+              <div className="absolute top-4 right-4 bg-secondary text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+                Mais completo
+              </div>
+
+              <div className="mb-5 mt-2">
+                <span className="text-xs font-semibold uppercase tracking-widest text-primary">Plano Completo</span>
+                <div className="mt-2 flex items-baseline gap-1">
+                  <span className="text-4xl sm:text-5xl font-serif font-bold text-primary">R$ 49</span>
+                  <span className="text-primary/70 text-sm">,90</span>
+                </div>
+                <p className="text-sm text-muted-foreground mt-1">pagamento único</p>
+              </div>
+
+              <ul className="space-y-3 mb-8 flex-grow">
+                {[
+                  "1.500 metáforas terapêuticas ilustradas",
+                  "15 volumes temáticos em PDF",
+                  "3 bônus de aplicação exclusivos",
+                  "Atualizações futuras inclusas",
+                  "Acesso vitalício",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-sm sm:text-base">
+                    <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-primary shrink-0 mt-0.5" />
                     <span className="font-medium">{item}</span>
                   </li>
                 ))}
               </ul>
-            </div>
 
-            <div className="text-center">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground text-base sm:text-xl px-8 py-6 sm:px-10 sm:py-8 rounded-full w-full shadow-lg hover:shadow-xl transition-all" data-testid="button-offer-cta">
-                Quero Acessar o Material Agora
+              <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-xl transition-all font-semibold" data-testid="button-offer-cta">
+                Quero o Plano Completo
               </Button>
-              <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mt-5 text-sm text-muted-foreground font-medium">
-                <span className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4" /> Compra segura</span>
-                <span className="hidden sm:inline text-border">·</span>
-                <span>Acesso digital</span>
-                <span className="hidden sm:inline text-border">·</span>
-                <span>Garantia de satisfação</span>
-              </div>
-            </div>
-          </motion.div>
+            </motion.div>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 mt-6 text-sm text-muted-foreground font-medium">
+            <span className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4" /> Compra segura</span>
+            <span className="hidden sm:inline text-border">·</span>
+            <span>Acesso digital imediato</span>
+            <span className="hidden sm:inline text-border">·</span>
+            <span>Garantia de satisfação</span>
+          </div>
 
           <motion.div 
             initial={{ opacity: 0, y: 16 }}

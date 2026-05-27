@@ -3,6 +3,16 @@ import { motion } from "framer-motion";
 import heroImage from "@assets/image_1779916666823.png";
 import problemImage from "@assets/image_1779919174498.png";
 import mechanismImage from "@assets/image_1779919073669.png";
+import vol1 from "@assets/image_1779919276865.png";
+import vol2 from "@assets/image_1779919287263.png";
+import vol3 from "@assets/image_1779919296457.png";
+import vol4 from "@assets/image_1779919305165.png";
+import vol5 from "@assets/image_1779919314682.png";
+import vol6 from "@assets/image_1779919363175.png";
+import vol7 from "@assets/image_1779919383629.png";
+import vol8 from "@assets/image_1779919401465.png";
+import vol9 from "@assets/image_1779919414922.png";
+import vol10 from "@assets/image_1779919431226.png";
 import sample1 from "@assets/image_1779918372561.png";
 import sample2 from "@assets/image_1779918385064.png";
 import sample3 from "@assets/image_1779918417939.png";
@@ -468,11 +478,21 @@ export default function Home() {
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
             {[
-              "Raiva e Frustração", "Medo e Insegurança", "Tristeza e Perdas", 
-              "Alegria e Gratidão", "Amor e Autoestima", "Culpa e Arrependimento", 
-              "Ansiedade e Preocupações", "Esperança e Propósito", "Coragem e Superação", 
-              "Aceitação e Paz Interior", "Identidade e Autenticidade", "Limites e Assertividade", 
-              "Relacionamentos e Conexões", "Autocuidado e Prioridades", "Perdão e Ressignificação"
+              { title: "Raiva e Frustração", img: vol1 },
+              { title: "Medo e Insegurança", img: vol2 },
+              { title: "Tristeza e Perdas", img: vol3 },
+              { title: "Alegria e Gratidão", img: vol4 },
+              { title: "Amor e Autoestima", img: vol5 },
+              { title: "Culpa e Arrependimento", img: vol6 },
+              { title: "Ansiedade e Preocupações", img: vol7 },
+              { title: "Esperança e Propósito", img: vol8 },
+              { title: "Coragem e Superação", img: vol9 },
+              { title: "Aceitação e Paz Interior", img: vol10 },
+              { title: "Identidade e Autenticidade", img: null },
+              { title: "Limites e Assertividade", img: null },
+              { title: "Relacionamentos e Conexões", img: null },
+              { title: "Autocuidado e Prioridades", img: null },
+              { title: "Perdão e Ressignificação", img: null },
             ].map((vol, i) => (
               <motion.div 
                 key={i}
@@ -480,10 +500,16 @@ export default function Home() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: (i % 5) * 0.04 }}
-                className="bg-card border border-border/80 p-3 sm:p-4 rounded-xl text-center hover:border-primary/40 hover:bg-primary/5 transition-colors cursor-default"
+                className="bg-card border border-border/80 rounded-xl overflow-hidden hover:border-primary/40 hover:shadow-md transition-all cursor-default"
               >
-                <div className="text-[10px] sm:text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">Vol. {i + 1}</div>
-                <div className="font-serif font-bold text-foreground text-xs sm:text-sm leading-snug">{vol}</div>
+                {vol.img ? (
+                  <img src={vol.img} alt={`Vol. ${i + 1} – ${vol.title}`} className="w-full h-auto block" />
+                ) : (
+                  <div className="p-3 sm:p-4 text-center h-full flex flex-col justify-center min-h-[120px]">
+                    <div className="text-[10px] sm:text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">Vol. {i + 1}</div>
+                    <div className="font-serif font-bold text-foreground text-xs sm:text-sm leading-snug">{vol.title}</div>
+                  </div>
+                )}
               </motion.div>
             ))}
           </div>

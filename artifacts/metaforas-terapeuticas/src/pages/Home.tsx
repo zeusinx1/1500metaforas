@@ -285,7 +285,7 @@ export default function Home() {
           </motion.p>
         </motion.div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {[
             { img: sample1, theme: "Ansiedade", desc: "História curta para gerar identificação" },
             { img: sample2, theme: "Raiva", desc: "Moral terapêutica para estimular reflexão" },
@@ -302,14 +302,14 @@ export default function Home() {
               transition={{ delay: i * 0.08 }}
             >
               <Card className="overflow-hidden border-border/60 hover:shadow-lg transition-shadow bg-card h-full flex flex-col">
-                <div className="aspect-square relative overflow-hidden bg-muted/20">
-                  <img src={card.img} alt={`Exemplo sobre ${card.theme}`} className="w-full h-full object-cover transition-transform hover:scale-105 duration-700" />
-                  <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-background/90 backdrop-blur text-foreground px-2 py-0.5 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-wider">
+                <div className="relative overflow-hidden bg-muted/20">
+                  <img src={card.img} alt={`Exemplo sobre ${card.theme}`} className="w-full h-auto block transition-transform hover:scale-105 duration-700" />
+                  <div className="absolute top-3 right-3 bg-background/90 backdrop-blur text-foreground px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider shadow-sm">
                     {card.theme}
                   </div>
                 </div>
-                <CardContent className="p-3 sm:p-5 flex-grow flex items-center justify-center text-center">
-                  <p className="text-muted-foreground font-medium text-xs sm:text-sm">{card.desc}</p>
+                <CardContent className="p-4 sm:p-5 flex items-center justify-center text-center">
+                  <p className="text-muted-foreground font-medium text-sm">{card.desc}</p>
                 </CardContent>
               </Card>
             </motion.div>

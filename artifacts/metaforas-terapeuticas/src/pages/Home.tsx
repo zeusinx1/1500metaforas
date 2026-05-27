@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import heroImage from "@assets/image_1779916666823.png";
+import problemImage from "@assets/image_1779917638849.png";
 import { 
   Accordion, 
   AccordionContent, 
@@ -113,6 +114,20 @@ export default function Home() {
             <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground leading-relaxed">
               Muitas pessoas sabem que estão sentindo algo intenso, mas não conseguem transformar aquilo em palavras. A raiva vira silêncio. A ansiedade vira confusão. A tristeza vira bloqueio. A frustração aparece como resistência.
             </motion.p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.97 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="mb-10"
+          >
+            <img
+              src={problemImage}
+              alt="Terapeuta mostrando uma metáfora ilustrada para paciente durante sessão"
+              className="w-full rounded-2xl sm:rounded-3xl shadow-xl border border-border/40 object-cover"
+            />
           </motion.div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

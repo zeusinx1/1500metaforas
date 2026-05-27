@@ -13,6 +13,7 @@ import vol7 from "@assets/image_1779919383629.png";
 import vol8 from "@assets/image_1779919401465.png";
 import vol9 from "@assets/image_1779919414922.png";
 import vol10 from "@assets/image_1779919431226.png";
+import collectionImage from "@assets/image_1779919759062.png";
 import vol11 from "@assets/image_1779919614055.png";
 import vol12 from "@assets/image_1779919621925.png";
 import vol13 from "@assets/image_1779919629254.png";
@@ -464,7 +465,7 @@ export default function Home() {
               viewport={{ once: true }}
             >
               <img 
-                src="/images/collection.png" 
+                src={collectionImage}
                 alt="Coleção de 15 volumes de metáforas terapêuticas" 
                 className="w-full rounded-2xl sm:rounded-3xl shadow-2xl"
                 data-testid="img-collection"

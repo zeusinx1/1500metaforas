@@ -764,7 +764,7 @@ export default function Home() {
               </ul>
 
               <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-xl transition-all font-semibold" data-testid="button-offer-cta" asChild>
-                <a href="https://pay.wiapy.com/" target="_blank" rel="noopener noreferrer">Quero o Plano Completo</a>
+                <a href="https://pay.wiapy.com/BN2ScrvaBK" target="_blank" rel="noopener noreferrer">Quero o Plano Completo</a>
               </Button>
             </motion.div>
           </div>

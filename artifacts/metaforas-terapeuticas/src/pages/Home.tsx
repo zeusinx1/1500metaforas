@@ -763,8 +763,8 @@ export default function Home() {
                 ))}
               </ul>
 
-              <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-xl transition-all font-semibold" data-testid="button-offer-cta">
-                Quero o Plano Completo
+              <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-xl transition-all font-semibold" data-testid="button-offer-cta" asChild>
+                <a href="https://pay.wiapy.com/" target="_blank" rel="noopener noreferrer">Quero o Plano Completo</a>
               </Button>
             </motion.div>
           </div>
@@ -933,15 +933,17 @@ export default function Home() {
 
               {/* CTA buttons */}
               <div className="space-y-3">
-                <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold shadow-lg text-sm sm:text-base">
-                  Sim, quero o Premium por R$27,90
+                <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold shadow-lg text-sm sm:text-base" asChild>
+                  <a href="https://pay.wiapy.com/" target="_blank" rel="noopener noreferrer">Sim, quero o Premium por R$27,90</a>
                 </Button>
-                <button
-                  onClick={() => setShowUpsellPopup(false)}
-                  className="w-full text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors py-2 underline underline-offset-2"
+                <a
+                  href="https://pay.wiapy.com/RYVmWQTqN4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors py-2 underline underline-offset-2 text-center block"
                 >
                   Continuar com o básico de R$10
-                </button>
+                </a>
                 <p className="text-center text-[10px] text-muted-foreground">
                   Oferta especial disponível apenas nesta etapa da compra.
                 </p>

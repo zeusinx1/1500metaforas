@@ -898,81 +898,49 @@ export default function Home() {
             </button>
 
             <div className="p-6 sm:p-8 pt-8">
-              {/* Stars */}
-              <div className="flex gap-0.5 mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 text-accent fill-current" />
-                ))}
-              </div>
-
-              {/* Title */}
+              {/* Header */}
+              <p className="text-xs font-semibold uppercase tracking-widest text-secondary mb-3">Oferta especial</p>
               <h2 className="text-xl sm:text-2xl font-serif font-bold text-foreground leading-snug mb-3">
-                Espere: por apenas R$17,90 a mais, você pode levar a versão Premium completa.
+                Espere! Leve o Premium por apenas R$17,90 a mais
               </h2>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed mb-6">
-                Você escolheu o plano básico com acesso às 1.500 Metáforas Terapêuticas Ilustradas, mas antes de finalizar, pode desbloquear agora a versão Premium com todos os bônus por um valor especial.
+                Você escolheu o plano básico de R$10, com acesso às 1.500 metáforas. Mas agora você pode desbloquear o Plano Premium, que normalmente custa R$49,90, por apenas:
               </p>
 
-              {/* Comparison */}
-              <div className="grid grid-cols-2 gap-3 mb-6">
-                {/* Básico */}
-                <div className="bg-muted/50 rounded-xl border border-border p-4">
-                  <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-1">Plano Básico</p>
-                  <p className="text-xl font-serif font-bold text-foreground mb-3">R$10</p>
-                  <ul className="space-y-2">
-                    {["1.500 metáforas ilustradas", "Acesso vitalício", "Material em PDF"].map((item, i) => (
-                      <li key={i} className="flex items-start gap-2 text-xs text-foreground/70">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-muted-foreground shrink-0 mt-0.5" />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                {/* Premium */}
-                <div className="bg-primary/5 rounded-xl border-2 border-primary p-4 relative">
-                  <div className="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-secondary text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full whitespace-nowrap shadow">
-                    Melhor escolha
-                  </div>
-                  <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-1">Plano Premium</p>
-                  <div className="mb-3">
-                    <span className="text-xs line-through text-muted-foreground">R$49,90</span>
-                    <p className="text-xl font-serif font-bold text-primary">R$27,90</p>
-                  </div>
-                  <ul className="space-y-2">
-                    {["Tudo do plano básico", "Guia Rápido de Aplicação", "Roteiro de Perguntas Reflexivas", "Checklist da Metáfora Ideal"].map((item, i) => (
-                      <li key={i} className="flex items-start gap-2 text-xs text-foreground/80 font-medium">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-primary shrink-0 mt-0.5" />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+              {/* Big price */}
+              <div className="text-center bg-primary/5 border border-primary/20 rounded-2xl py-5 px-4 mb-6">
+                <span className="text-xs line-through text-muted-foreground block mb-1">normalmente R$49,90</span>
+                <p className="text-5xl font-serif font-bold text-primary">R$27,90</p>
+                <p className="text-sm text-muted-foreground mt-2">Por só <strong className="text-foreground">R$17,90 a mais</strong>, você leva a versão completa.</p>
               </div>
 
-              {/* Persuasive text */}
-              <div className="bg-muted/40 rounded-xl border border-border p-4 mb-6 text-sm text-foreground/80 leading-relaxed space-y-2">
-                <p>Com o plano básico, você recebe as metáforas.</p>
-                <p>Com o plano Premium, você recebe também os recursos que ajudam a <strong>escolher, conduzir e aplicar melhor</strong> cada metáfora em sessões, atendimentos ou atividades emocionais.</p>
-                <p className="font-medium text-foreground">Você não leva apenas o conteúdo — você leva um caminho mais simples para usar o material com mais confiança.</p>
-              </div>
-
-              {/* Price call */}
-              <div className="text-center mb-5">
-                <p className="text-xs text-muted-foreground mb-1">O plano Premium normalmente custa R$49,90, mas agora:</p>
-                <p className="text-4xl font-serif font-bold text-primary">R$27,90</p>
-                <p className="text-sm text-muted-foreground mt-1">Por apenas <strong className="text-foreground">R$17,90 a mais</strong> você transforma sua compra em uma versão completa.</p>
-              </div>
+              {/* Feature list */}
+              <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-3">No Premium você recebe:</p>
+              <ul className="space-y-2.5 mb-7">
+                {[
+                  "1.500 metáforas terapêuticas ilustradas",
+                  "Acesso vitalício",
+                  "Guia de aplicação das metáforas em sessão",
+                  "Roteiro de perguntas reflexivas",
+                  "Checklist de escolha da metáfora ideal",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-sm sm:text-base">
+                    <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${i < 2 ? "text-muted-foreground" : "text-primary"}`} />
+                    <span className={i < 2 ? "text-muted-foreground" : "font-medium"}>{item}</span>
+                  </li>
+                ))}
+              </ul>
 
               {/* CTA buttons */}
               <div className="space-y-3">
-                <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold shadow-lg text-sm sm:text-base px-4">
-                  Sim, quero desbloquear o Premium por R$27,90
+                <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold shadow-lg text-sm sm:text-base">
+                  Sim, quero o Premium por R$27,90
                 </Button>
                 <button
                   onClick={() => setShowUpsellPopup(false)}
                   className="w-full text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors py-2 underline underline-offset-2"
                 >
-                  Não, quero continuar apenas com o plano básico
+                  Continuar com o básico de R$10
                 </button>
                 <p className="text-center text-[10px] text-muted-foreground">
                   Oferta especial disponível apenas nesta etapa da compra.

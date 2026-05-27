@@ -1,7 +1,8 @@
 import React from "react";
 import { motion } from "framer-motion";
 import heroImage from "@assets/image_1779916666823.png";
-import problemImage from "@assets/image_1779917638849.png";
+import problemImage from "@assets/image_1779918194029.png";
+import mechanismImage from "@assets/image_1779918213886.png";
 import { 
   Accordion, 
   AccordionContent, 
@@ -214,8 +215,8 @@ export default function Home() {
               viewport={{ once: true }}
             >
               <img 
-                src="/images/mechanism.png" 
-                alt="Ilustração do método ponte visual terapêutica" 
+                src={mechanismImage} 
+                alt="Página real do produto mostrando o Método Ponte Visual Terapêutica com os 4 componentes" 
                 className="w-full rounded-2xl sm:rounded-3xl shadow-xl border border-border"
                 data-testid="img-mechanism"
               />

@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import heroImage from "@assets/image_1779916666823.png";
 import { 
   Accordion, 
   AccordionContent, 
@@ -90,8 +91,8 @@ export default function Home() {
           >
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent rounded-2xl sm:rounded-3xl -rotate-2 transform scale-105 -z-10"></div>
             <img 
-              src="/images/hero-mockup.png" 
-              alt="Livro ilustrado aberto mostrando metáfora terapêutica em aquarela suave" 
+              src={heroImage} 
+              alt="Coleção completa de 1.500 Metáforas Terapêuticas Ilustradas em 15 volumes" 
               className="w-full aspect-[4/3] object-cover rounded-2xl sm:rounded-3xl shadow-2xl border border-border/50"
               data-testid="img-hero-mockup"
             />

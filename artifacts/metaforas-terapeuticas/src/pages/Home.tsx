@@ -1,6 +1,5 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Link } from "wouter";
 import { 
   Accordion, 
   AccordionContent, 
@@ -27,89 +26,98 @@ export default function Home() {
     show: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.15
+        staggerChildren: 0.12
       }
     }
   };
 
   const fadeIn = {
-    hidden: { opacity: 0, y: 30 },
+    hidden: { opacity: 0, y: 24 },
     show: { 
       opacity: 1, 
       y: 0,
-      transition: { duration: 0.6, ease: "easeOut" }
+      transition: { duration: 0.55, ease: "easeOut" }
     }
   };
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden font-sans selection:bg-primary selection:text-white">
-      {/* 1. HERO / FIRST FOLD */}
-      <section className="relative pt-24 pb-20 md:pt-32 md:pb-28 px-6 lg:px-8 max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12" data-testid="section-hero">
-        <motion.div 
-          className="lg:w-1/2 flex flex-col items-start text-left"
-          initial="hidden"
-          animate="show"
-          variants={staggerContainer}
-        >
-          <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary/15 text-secondary-foreground text-sm font-medium mb-6">
-            <Sparkles className="w-4 h-4" />
-            <span>Biblioteca Premium de Metáforas</span>
+
+      {/* 1. HERO */}
+      <section className="relative pt-14 pb-14 md:pt-28 md:pb-24 px-5 sm:px-8 lg:px-12 max-w-7xl mx-auto" data-testid="section-hero">
+        <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+          <motion.div 
+            className="w-full lg:w-1/2 flex flex-col items-center text-center lg:items-start lg:text-left"
+            initial="hidden"
+            animate="show"
+            variants={staggerContainer}
+          >
+            <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary/15 text-secondary-foreground text-xs sm:text-sm font-medium mb-5">
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
+              <span>Biblioteca Premium de Metáforas</span>
+            </motion.div>
+
+            <motion.h1 variants={fadeIn} className="text-[1.75rem] sm:text-4xl md:text-5xl lg:text-[3.25rem] font-serif font-bold text-foreground leading-[1.15] mb-5 tracking-tight">
+              1.500 Metáforas Terapêuticas Ilustradas Para Transformar Emoções Difíceis em Clareza, Reflexão e Ação Dentro da Sessão
+            </motion.h1>
+
+            <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground mb-7 leading-relaxed max-w-xl">
+              Use páginas ilustradas com história, moral terapêutica e exercício prático para tornar suas sessões mais claras, profundas e memoráveis.
+            </motion.p>
+
+            <motion.div variants={fadeIn} className="flex flex-col items-center lg:items-start gap-3 w-full">
+              <Button
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground text-base sm:text-lg px-6 py-5 sm:px-8 sm:py-6 rounded-full w-full sm:w-auto shadow-lg hover:shadow-xl transition-all"
+                data-testid="button-hero-cta"
+              >
+                Quero Acessar as 1.500 Metáforas Ilustradas
+              </Button>
+
+              <div className="flex flex-wrap justify-center lg:justify-start gap-x-4 gap-y-1 text-sm text-muted-foreground mt-1" data-testid="text-hero-microcopy">
+                <span className="flex items-center gap-1"><CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> Acesso digital imediato</span>
+                <span className="flex items-center gap-1"><FileText className="w-4 h-4 text-primary shrink-0" /> Material em PDF</span>
+                <span className="flex items-center gap-1"><CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> Uso presencial ou online</span>
+              </div>
+            </motion.div>
           </motion.div>
-          <motion.h1 variants={fadeIn} className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-foreground leading-[1.1] mb-6 tracking-tight">
-            1.500 Metáforas Terapêuticas Ilustradas Para Transformar Emoções Difíceis em Clareza, Reflexão e Ação Dentro da Sessão
-          </motion.h1>
-          <motion.p variants={fadeIn} className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed max-w-2xl">
-            Use páginas ilustradas com história, moral terapêutica e exercício prático para tornar suas sessões mais claras, profundas e memoráveis.
-          </motion.p>
-          <motion.div variants={fadeIn} className="flex flex-col sm:flex-row items-start sm:items-center gap-4 w-full">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground text-lg px-8 py-6 rounded-full w-full sm:w-auto shadow-lg hover:shadow-xl transition-all" data-testid="button-hero-cta">
-              Quero Acessar as 1.500 Metáforas Ilustradas
-            </Button>
-            <p className="text-sm text-muted-foreground flex flex-col sm:flex-row gap-2 mt-2 sm:mt-0" data-testid="text-hero-microcopy">
-              <span className="flex items-center gap-1"><CheckCircle2 className="w-4 h-4 text-primary" /> Acesso digital imediato</span>
-              <span className="hidden sm:inline">·</span>
-              <span className="flex items-center gap-1"><FileText className="w-4 h-4 text-primary" /> Material em PDF</span>
-            </p>
+
+          <motion.div 
+            className="w-full lg:w-1/2 relative"
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+          >
+            <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent rounded-2xl sm:rounded-3xl -rotate-2 transform scale-105 -z-10"></div>
+            <img 
+              src="/images/hero-mockup.png" 
+              alt="Livro ilustrado aberto mostrando metáfora terapêutica em aquarela suave" 
+              className="w-full aspect-[4/3] object-cover rounded-2xl sm:rounded-3xl shadow-2xl border border-border/50"
+              data-testid="img-hero-mockup"
+            />
           </motion.div>
-          <motion.p variants={fadeIn} className="text-sm text-muted-foreground mt-2">
-            Uso em sessões presenciais ou online
-          </motion.p>
-        </motion.div>
-        <motion.div 
-          className="lg:w-1/2 relative w-full aspect-video lg:aspect-square"
-          initial={{ opacity: 0, scale: 0.95 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-        >
-          <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent rounded-3xl -rotate-3 transform scale-105 -z-10"></div>
-          <img 
-            src="/images/hero-mockup.png" 
-            alt="Livro ilustrado aberto mostrando uma metáfora terapêutica em estilo aquarela suave" 
-            className="w-full h-full object-cover rounded-3xl shadow-2xl border border-border/50"
-            data-testid="img-hero-mockup"
-          />
-        </motion.div>
+        </div>
       </section>
 
-      {/* 2. PROBLEM SECTION */}
-      <section className="py-24 bg-muted/30 px-6 lg:px-8" data-testid="section-problem">
+      {/* 2. PROBLEM */}
+      <section className="py-16 md:py-24 bg-muted/30 px-5 sm:px-8 lg:px-12" data-testid="section-problem">
         <div className="max-w-4xl mx-auto">
           <motion.div 
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true, margin: "-80px" }}
             variants={staggerContainer}
-            className="text-center mb-16"
+            className="text-center mb-10 md:mb-14"
           >
-            <motion.h2 variants={fadeIn} className="text-3xl md:text-4xl font-serif font-bold mb-6">
+            <motion.h2 variants={fadeIn} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-5 leading-snug">
               Quando a emoção é difícil demais para explicar, a sessão pode travar.
             </motion.h2>
-            <motion.p variants={fadeIn} className="text-lg text-muted-foreground leading-relaxed">
+            <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground leading-relaxed">
               Muitas pessoas sabem que estão sentindo algo intenso, mas não conseguem transformar aquilo em palavras. A raiva vira silêncio. A ansiedade vira confusão. A tristeza vira bloqueio. A frustração aparece como resistência.
             </motion.p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-6 mt-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
               "Quando o paciente diz: 'não sei explicar'",
               "Quando a criança ou adolescente não consegue nomear a emoção",
@@ -119,93 +127,97 @@ export default function Home() {
             ].map((point, index) => (
               <motion.div 
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="flex items-start gap-4 p-6 bg-card rounded-2xl shadow-sm border border-border"
+                transition={{ delay: index * 0.08 }}
+                className="flex items-start gap-3 p-5 bg-card rounded-xl shadow-sm border border-border"
               >
-                <div className="mt-1 bg-destructive/10 p-2 rounded-full text-destructive shrink-0">
+                <div className="mt-1.5 bg-destructive/10 p-1.5 rounded-full shrink-0">
                   <div className="w-2 h-2 rounded-full bg-destructive"></div>
                 </div>
-                <p className="text-card-foreground font-medium">{point}</p>
+                <p className="text-card-foreground font-medium text-sm sm:text-base">{point}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 3. BIG IDEA SECTION */}
-      <section className="py-24 px-6 lg:px-8 max-w-5xl mx-auto" data-testid="section-big-idea">
+      {/* 3. BIG IDEA */}
+      <section className="py-16 md:py-24 px-5 sm:px-8 lg:px-12 max-w-5xl mx-auto" data-testid="section-big-idea">
         <motion.div 
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
           variants={staggerContainer}
-          className="flex flex-col md:flex-row gap-12 items-center"
+          className="flex flex-col md:flex-row gap-8 md:gap-12 items-center"
         >
-          <div className="md:w-2/3">
-            <motion.h2 variants={fadeIn} className="text-3xl md:text-4xl font-serif font-bold mb-6 text-primary">
+          <div className="w-full md:w-2/3">
+            <motion.h2 variants={fadeIn} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-5 text-primary leading-snug">
               Uma imagem terapêutica pode abrir caminhos que a explicação sozinha não alcança.
             </motion.h2>
-            <motion.p variants={fadeIn} className="text-lg text-muted-foreground leading-relaxed mb-6">
-              A maioria das pessoas não trava porque não quer mudar. Muitas vezes, elas travam porque ainda não conseguem transformar o que sentem em algo claro, visível e compreensível. 
+            <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-4">
+              A maioria das pessoas não trava porque não quer mudar. Muitas vezes, elas travam porque ainda não conseguem transformar o que sentem em algo claro, visível e compreensível.
             </motion.p>
-            <motion.p variants={fadeIn} className="text-lg text-muted-foreground leading-relaxed">
+            <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground leading-relaxed">
               Por isso, as metáforas ilustradas funcionam como uma ponte: elas tornam emoções abstratas mais simples de observar, conversar e transformar em ação prática.
             </motion.p>
           </div>
-          <motion.div variants={fadeIn} className="md:w-1/3 p-8 bg-secondary/10 rounded-3xl border border-secondary/20 relative">
-            <div className="absolute -top-4 -left-4 text-6xl text-secondary/30 font-serif leading-none">"</div>
-            <p className="text-xl font-serif italic text-foreground relative z-10 leading-relaxed">
+          <motion.div variants={fadeIn} className="w-full md:w-1/3 p-6 sm:p-8 bg-secondary/10 rounded-2xl sm:rounded-3xl border border-secondary/20 relative">
+            <div className="absolute -top-3 -left-2 text-5xl text-secondary/30 font-serif leading-none select-none">"</div>
+            <p className="text-lg sm:text-xl font-serif italic text-foreground relative z-10 leading-relaxed">
               Quando a emoção é confusa demais para ser explicada em palavras, uma imagem terapêutica pode abrir o caminho para o insight.
             </p>
           </motion.div>
         </motion.div>
       </section>
 
-      {/* 4. UNIQUE MECHANISM */}
-      <section className="py-24 bg-card border-y border-border px-6 lg:px-8" data-testid="section-mechanism">
+      {/* 4. MECHANISM */}
+      <section className="py-16 md:py-24 bg-card border-y border-border px-5 sm:px-8 lg:px-12" data-testid="section-mechanism">
         <div className="max-w-6xl mx-auto">
           <motion.div 
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
             variants={staggerContainer}
-            className="text-center mb-16 max-w-3xl mx-auto"
+            className="text-center mb-12 md:mb-16 max-w-3xl mx-auto"
           >
-            <motion.span variants={fadeIn} className="text-primary font-semibold tracking-wider uppercase text-sm mb-4 block">
+            <motion.span variants={fadeIn} className="text-primary font-semibold tracking-wider uppercase text-xs sm:text-sm mb-3 block">
               Método Ponte Visual Terapêutica
             </motion.span>
-            <motion.h2 variants={fadeIn} className="text-3xl md:text-4xl font-serif font-bold mb-6">
+            <motion.h2 variants={fadeIn} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-5">
               Conheça o Método Ponte Visual Terapêutica
             </motion.h2>
-            <motion.p variants={fadeIn} className="text-lg text-muted-foreground">
+            <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground">
               O Método Ponte Visual Terapêutica foi criado para ajudar profissionais a conduzirem reflexões emocionais de forma mais clara, visual e aplicável.
             </motion.p>
           </motion.div>
 
-          <div className="flex flex-col lg:flex-row gap-12 items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-14 items-center">
             <motion.div 
-              className="lg:w-1/2 w-full"
-              initial={{ opacity: 0, x: -30 }}
+              className="w-full lg:w-1/2"
+              initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
               <img 
                 src="/images/mechanism.png" 
-                alt="Ilustração do método ponte visual mostrando uma transição entre tempestade e calmaria" 
-                className="w-full rounded-3xl shadow-xl border border-border"
+                alt="Ilustração do método ponte visual terapêutica" 
+                className="w-full rounded-2xl sm:rounded-3xl shadow-xl border border-border"
                 data-testid="img-mechanism"
               />
             </motion.div>
 
-            <div className="lg:w-1/2 w-full space-y-8">
-              <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground bg-muted/50 p-3 rounded-lg overflow-x-auto whitespace-nowrap mb-8 border border-border/50">
-                <span>emoção difícil</span> <ArrowRight className="w-4 h-4 shrink-0 text-primary" /> 
-                <span>imagem compreensível</span> <ArrowRight className="w-4 h-4 shrink-0 text-primary" /> 
-                <span>reflexão guiada</span> <ArrowRight className="w-4 h-4 shrink-0 text-primary" /> 
-                <span>exercício prático</span>
+            <div className="w-full lg:w-1/2 space-y-7">
+              {/* Flow steps — vertical on mobile, horizontal feel */}
+              <div className="grid grid-cols-2 sm:flex sm:flex-row items-center gap-2 text-xs sm:text-sm font-medium text-muted-foreground bg-muted/50 p-3 rounded-lg border border-border/50">
+                <span className="text-center sm:text-left">emoção difícil</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0 text-primary hidden sm:block" />
+                <span className="text-center sm:text-left">imagem compreensível</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0 text-primary hidden sm:block" />
+                <span className="text-center sm:text-left">reflexão guiada</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0 text-primary hidden sm:block" />
+                <span className="text-center sm:text-left">exercício prático</span>
               </div>
 
               {[
@@ -216,18 +228,18 @@ export default function Home() {
               ].map((step, i) => (
                 <motion.div 
                   key={i}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 16 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.1 }}
                   className="flex gap-4"
                 >
-                  <div className="mt-1 shrink-0 w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-                    <step.icon className="w-5 h-5" />
+                  <div className="mt-0.5 shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                    <step.icon className="w-4 h-4 sm:w-5 sm:h-5" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold font-serif mb-2">{step.title}</h3>
-                    <p className="text-muted-foreground">{step.desc}</p>
+                    <h3 className="text-lg sm:text-xl font-bold font-serif mb-1">{step.title}</h3>
+                    <p className="text-muted-foreground text-sm sm:text-base">{step.desc}</p>
                   </div>
                 </motion.div>
               ))}
@@ -236,24 +248,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. REAL PAGES / PROOF SECTION */}
-      <section className="py-24 px-6 lg:px-8 max-w-7xl mx-auto" data-testid="section-proof">
+      {/* 5. REAL PAGES */}
+      <section className="py-16 md:py-24 px-5 sm:px-8 lg:px-12 max-w-7xl mx-auto" data-testid="section-proof">
         <motion.div 
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
           variants={staggerContainer}
-          className="text-center mb-16 max-w-3xl mx-auto"
+          className="text-center mb-10 md:mb-14 max-w-3xl mx-auto"
         >
-          <motion.h2 variants={fadeIn} className="text-3xl md:text-4xl font-serif font-bold mb-6">
+          <motion.h2 variants={fadeIn} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-5">
             Veja por dentro das metáforas terapêuticas ilustradas
           </motion.h2>
-          <motion.p variants={fadeIn} className="text-lg text-muted-foreground">
+          <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground">
             Cada página foi pensada para ser simples, visual e prática, permitindo que o profissional use a metáfora como apoio em sessões, atividades, grupos ou processos de educação emocional.
           </motion.p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
           {[
             { img: "sample-1.png", theme: "Ansiedade", desc: "História curta para gerar identificação" },
             { img: "sample-2.png", theme: "Raiva", desc: "Moral terapêutica para estimular reflexão" },
@@ -267,17 +279,17 @@ export default function Home() {
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
+              transition={{ delay: i * 0.08 }}
             >
               <Card className="overflow-hidden border-border/60 hover:shadow-lg transition-shadow bg-card h-full flex flex-col">
                 <div className="aspect-square relative overflow-hidden bg-muted/20">
-                  <img src={`/images/${card.img}`} alt={`Exemplo de página sobre ${card.theme}`} className="w-full h-full object-cover transition-transform hover:scale-105 duration-700" />
-                  <div className="absolute top-4 right-4 bg-background/90 backdrop-blur text-foreground px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">
+                  <img src={`/images/${card.img}`} alt={`Exemplo sobre ${card.theme}`} className="w-full h-full object-cover transition-transform hover:scale-105 duration-700" />
+                  <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-background/90 backdrop-blur text-foreground px-2 py-0.5 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-wider">
                     {card.theme}
                   </div>
                 </div>
-                <CardContent className="p-6 flex-grow flex items-center justify-center text-center">
-                  <p className="text-muted-foreground font-medium">{card.desc}</p>
+                <CardContent className="p-3 sm:p-5 flex-grow flex items-center justify-center text-center">
+                  <p className="text-muted-foreground font-medium text-xs sm:text-sm">{card.desc}</p>
                 </CardContent>
               </Card>
             </motion.div>
@@ -285,78 +297,76 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 6. "FOR WHOM" SECTION */}
-      <section className="py-24 bg-primary text-primary-foreground px-6 lg:px-8" data-testid="section-for-whom">
+      {/* 6. FOR WHOM */}
+      <section className="py-16 md:py-24 bg-primary text-primary-foreground px-5 sm:px-8 lg:px-12" data-testid="section-for-whom">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-serif font-bold mb-16 text-center max-w-3xl mx-auto"
+            className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-10 md:mb-14 text-center max-w-3xl mx-auto leading-snug"
           >
             Criado para profissionais que trabalham com emoções, comportamento e desenvolvimento humano
           </motion.h2>
 
-          <div className="grid md:grid-cols-2 gap-8 mb-16">
-            <motion.div 
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="bg-primary-foreground/10 p-8 rounded-3xl border border-primary-foreground/20 backdrop-blur-sm"
-            >
-              <h3 className="text-2xl font-serif font-bold mb-4 flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full bg-primary-foreground/20 flex items-center justify-center">1</div>
-                Para psicólogos e terapeutas
-              </h3>
-              <p className="text-primary-foreground/80 leading-relaxed text-lg">
-                Use as metáforas como apoio visual em sessões individuais ou em grupo, ajudando o paciente a compreender emoções, padrões, conflitos internos, limites, perdas, ansiedade, autoestima e relações de forma mais clara e menos defensiva.
-              </p>
-            </motion.div>
-
-            <motion.div 
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="bg-primary-foreground/10 p-8 rounded-3xl border border-primary-foreground/20 backdrop-blur-sm"
-            >
-              <h3 className="text-2xl font-serif font-bold mb-4 flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full bg-primary-foreground/20 flex items-center justify-center">2</div>
-                Para psicopedagogos e educadores emocionais
-              </h3>
-              <p className="text-primary-foreground/80 leading-relaxed text-lg">
-                Use as histórias ilustradas para trabalhar sentimentos, comportamento, convivência, autorregulação, frustração, empatia e comunicação emocional de forma mais didática, acessível e participativa.
-              </p>
-            </motion.div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-8 mb-12 md:mb-16">
+            {[
+              {
+                num: "1",
+                title: "Para psicólogos e terapeutas",
+                text: "Use as metáforas como apoio visual em sessões individuais ou em grupo, ajudando o paciente a compreender emoções, padrões, conflitos internos, limites, perdas, ansiedade, autoestima e relações de forma mais clara e menos defensiva."
+              },
+              {
+                num: "2",
+                title: "Para psicopedagogos e educadores emocionais",
+                text: "Use as histórias ilustradas para trabalhar sentimentos, comportamento, convivência, autorregulação, frustração, empatia e comunicação emocional de forma mais didática, acessível e participativa."
+              }
+            ].map((block, i) => (
+              <motion.div 
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-primary-foreground/10 p-6 sm:p-8 rounded-2xl sm:rounded-3xl border border-primary-foreground/20"
+              >
+                <h3 className="text-lg sm:text-2xl font-serif font-bold mb-3 flex items-center gap-3">
+                  <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-primary-foreground/20 flex items-center justify-center shrink-0 text-sm sm:text-base">{block.num}</div>
+                  {block.title}
+                </h3>
+                <p className="text-primary-foreground/80 leading-relaxed text-sm sm:text-base md:text-lg">{block.text}</p>
+              </motion.div>
+            ))}
           </div>
 
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center max-w-4xl mx-auto border-t border-primary-foreground/20 pt-12"
+            className="text-center max-w-4xl mx-auto border-t border-primary-foreground/20 pt-10 md:pt-12"
           >
-            <p className="text-xl md:text-2xl font-serif italic text-primary-foreground/90">
+            <p className="text-lg sm:text-xl md:text-2xl font-serif italic text-primary-foreground/90 leading-relaxed">
               "Se você trabalha ajudando pessoas a entenderem melhor o que sentem, este material foi criado para transformar emoções difíceis em imagens simples, conversas profundas e exercícios práticos."
             </p>
           </motion.div>
         </div>
       </section>
 
-      {/* 7. BENEFITS SECTION */}
-      <section className="py-24 px-6 lg:px-8 max-w-7xl mx-auto" data-testid="section-benefits">
+      {/* 7. BENEFITS */}
+      <section className="py-16 md:py-24 px-5 sm:px-8 lg:px-12 max-w-7xl mx-auto" data-testid="section-benefits">
         <motion.div 
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
           variants={staggerContainer}
-          className="text-center mb-16 max-w-3xl mx-auto"
+          className="text-center mb-10 md:mb-14 max-w-3xl mx-auto"
         >
-          <motion.h2 variants={fadeIn} className="text-3xl md:text-4xl font-serif font-bold mb-6">
+          <motion.h2 variants={fadeIn} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold leading-snug">
             Com este material, você poderá conduzir sessões e atividades com mais clareza, profundidade e praticidade
           </motion.h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {[
             { title: "Facilitar conversas difíceis", desc: "Use histórias visuais para abrir diálogos sobre emoções que muitas pessoas têm dificuldade de explicar.", icon: MessageCircle },
             { title: "Reduzir resistência emocional", desc: "A metáfora permite que a pessoa se reconheça na história sem se sentir diretamente confrontada.", icon: ShieldCheck },
@@ -367,45 +377,45 @@ export default function Home() {
           ].map((benefit, i) => (
             <motion.div 
               key={i}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="bg-card p-8 rounded-3xl border border-border hover:border-primary/30 hover:shadow-md transition-all"
+              transition={{ delay: i * 0.08 }}
+              className="bg-card p-6 sm:p-8 rounded-2xl sm:rounded-3xl border border-border hover:border-primary/30 hover:shadow-md transition-all"
             >
-              <div className="w-12 h-12 rounded-2xl bg-secondary/20 flex items-center justify-center text-secondary-foreground mb-6">
-                <benefit.icon className="w-6 h-6 text-secondary" />
+              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-secondary/20 flex items-center justify-center mb-4 sm:mb-6">
+                <benefit.icon className="w-5 h-5 sm:w-6 sm:h-6 text-secondary" />
               </div>
-              <h3 className="text-xl font-bold font-serif mb-3">{benefit.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">{benefit.desc}</p>
+              <h3 className="text-base sm:text-xl font-bold font-serif mb-2 sm:mb-3">{benefit.title}</h3>
+              <p className="text-muted-foreground leading-relaxed text-sm sm:text-base">{benefit.desc}</p>
             </motion.div>
           ))}
         </div>
       </section>
 
-      {/* 8. WHAT YOU GET & 9. 15 VOLUMES */}
-      <section className="py-24 bg-muted/40 border-t border-border px-6 lg:px-8" data-testid="section-what-you-get">
+      {/* 8. WHAT YOU GET + 9. 15 VOLUMES */}
+      <section className="py-16 md:py-24 bg-muted/40 border-t border-border px-5 sm:px-8 lg:px-12" data-testid="section-what-you-get">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col lg:flex-row gap-16 items-center mb-24">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-16 items-center mb-16 md:mb-24">
             <motion.div 
-              className="lg:w-1/2"
-              initial={{ opacity: 0, x: -30 }}
+              className="w-full lg:w-1/2"
+              initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-5 leading-snug">
                 O que está incluído no 1.500 Metáforas Terapêuticas Ilustradas
               </h2>
-              <p className="text-lg text-muted-foreground mb-8">
+              <p className="text-base sm:text-lg text-muted-foreground mb-7">
                 Você recebe uma biblioteca digital organizada em 15 volumes temáticos, com 100 metáforas por volume, totalizando 1.500 metáforas terapêuticas ilustradas.
               </p>
-              <div className="bg-card border border-border p-6 rounded-2xl">
-                <h4 className="font-semibold text-foreground mb-4">Cada página de metáfora inclui:</h4>
-                <ul className="space-y-3">
+              <div className="bg-card border border-border p-5 sm:p-6 rounded-xl sm:rounded-2xl">
+                <h4 className="font-semibold text-foreground mb-4 text-sm sm:text-base">Cada página de metáfora inclui:</h4>
+                <ul className="space-y-2.5 sm:space-y-3">
                   {['Título da metáfora', 'Ilustração terapêutica', 'História curta para identificação', 'Moral terapêutica', 'Aplicação prática para o profissional', 'Exercício guiado para o paciente'].map((item, i) => (
                     <li key={i} className="flex items-center gap-3 text-muted-foreground">
-                      <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
-                      <span>{item}</span>
+                      <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-primary shrink-0" />
+                      <span className="text-sm sm:text-base">{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -413,7 +423,7 @@ export default function Home() {
             </motion.div>
             
             <motion.div 
-              className="lg:w-1/2"
+              className="w-full lg:w-1/2"
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
@@ -421,22 +431,22 @@ export default function Home() {
               <img 
                 src="/images/collection.png" 
                 alt="Coleção de 15 volumes de metáforas terapêuticas" 
-                className="w-full rounded-3xl shadow-2xl"
+                className="w-full rounded-2xl sm:rounded-3xl shadow-2xl"
                 data-testid="img-collection"
               />
             </motion.div>
           </div>
 
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-10 md:mb-14"
           >
-            <h3 className="text-2xl md:text-3xl font-serif font-bold">15 volumes organizados por emoções e demandas terapêuticas</h3>
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-bold">15 volumes organizados por emoções e demandas terapêuticas</h3>
           </motion.div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
             {[
               "Raiva e Frustração", "Medo e Insegurança", "Tristeza e Perdas", 
               "Alegria e Gratidão", "Amor e Autoestima", "Culpa e Arrependimento", 
@@ -449,11 +459,11 @@ export default function Home() {
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
-                transition={{ delay: (i % 5) * 0.05 }}
-                className="bg-card border border-border/80 p-4 rounded-xl text-center hover:border-primary/40 hover:bg-primary/5 transition-colors cursor-default"
+                transition={{ delay: (i % 5) * 0.04 }}
+                className="bg-card border border-border/80 p-3 sm:p-4 rounded-xl text-center hover:border-primary/40 hover:bg-primary/5 transition-colors cursor-default"
               >
-                <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">Volume {i + 1}</div>
-                <div className="font-serif font-bold text-foreground">{vol}</div>
+                <div className="text-[10px] sm:text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">Vol. {i + 1}</div>
+                <div className="font-serif font-bold text-foreground text-xs sm:text-sm leading-snug">{vol}</div>
               </motion.div>
             ))}
           </div>
@@ -461,36 +471,36 @@ export default function Home() {
       </section>
 
       {/* 10. HOW TO USE */}
-      <section className="py-24 px-6 lg:px-8 max-w-5xl mx-auto" data-testid="section-how-to-use">
+      <section className="py-16 md:py-24 px-5 sm:px-8 lg:px-12 max-w-5xl mx-auto" data-testid="section-how-to-use">
         <motion.div 
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
           variants={staggerContainer}
         >
-          <motion.h2 variants={fadeIn} className="text-3xl md:text-4xl font-serif font-bold mb-16 text-center">
+          <motion.h2 variants={fadeIn} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-10 md:mb-14 text-center">
             Como usar as metáforas nas suas sessões ou atividades
           </motion.h2>
 
           <div className="relative">
-            <div className="absolute left-8 top-10 bottom-10 w-0.5 bg-border hidden md:block"></div>
+            <div className="absolute left-[1.875rem] top-10 bottom-10 w-0.5 bg-border hidden md:block"></div>
             
-            <div className="space-y-12">
+            <div className="space-y-6 md:space-y-10">
               {[
                 { title: "Escolha o tema emocional", desc: "Selecione o volume mais alinhado à demanda: raiva, ansiedade, medo, autoestima, limites ou outro tema." },
                 { title: "Apresente a metáfora", desc: "Leia a história ou mostre a página ilustrada para a pessoa." },
                 { title: "Conduza a reflexão", desc: "Use a moral terapêutica para abrir uma conversa mais profunda." },
                 { title: "Aplique o exercício", desc: "Finalize com uma pergunta ou atividade prática para transformar o insight em ação." }
               ].map((step, i) => (
-                <motion.div variants={fadeIn} key={i} className="flex flex-col md:flex-row gap-6 md:gap-12 relative">
-                  <div className="md:w-16 flex-shrink-0 flex justify-start md:justify-center relative z-10">
-                    <div className="w-16 h-16 rounded-full bg-background border-4 border-primary text-primary flex items-center justify-center text-2xl font-bold font-serif shadow-sm">
+                <motion.div variants={fadeIn} key={i} className="flex flex-row gap-5 md:gap-10 relative">
+                  <div className="shrink-0 flex justify-center relative z-10">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full bg-background border-4 border-primary text-primary flex items-center justify-center text-lg sm:text-2xl font-bold font-serif shadow-sm">
                       {i + 1}
                     </div>
                   </div>
-                  <div className="md:pt-4 bg-card md:bg-transparent p-6 md:p-0 rounded-2xl border md:border-none border-border">
-                    <h3 className="text-2xl font-bold font-serif mb-3">{step.title}</h3>
-                    <p className="text-muted-foreground text-lg">{step.desc}</p>
+                  <div className="pt-2 md:pt-4 flex-1 bg-card p-4 sm:p-6 rounded-xl md:rounded-2xl border border-border">
+                    <h3 className="text-lg sm:text-xl md:text-2xl font-bold font-serif mb-2">{step.title}</h3>
+                    <p className="text-muted-foreground text-sm sm:text-base md:text-lg">{step.desc}</p>
                   </div>
                 </motion.div>
               ))}
@@ -499,36 +509,36 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* 11. PROOF / TANGIBILITY & 12. BONUSES */}
-      <section className="py-24 bg-secondary/10 border-y border-secondary/20 px-6 lg:px-8" data-testid="section-bonuses">
+      {/* 11. PROOF & 12. BONUSES */}
+      <section className="py-16 md:py-24 bg-secondary/10 border-y border-secondary/20 px-5 sm:px-8 lg:px-12" data-testid="section-bonuses">
         <div className="max-w-6xl mx-auto">
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="bg-card rounded-3xl p-8 md:p-12 shadow-sm border border-border mb-20 text-center max-w-4xl mx-auto"
+            className="bg-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-12 shadow-sm border border-border mb-14 md:mb-20 text-center max-w-4xl mx-auto"
           >
-            <h2 className="text-2xl md:text-3xl font-serif font-bold mb-6">Não é um arquivo solto. É uma biblioteca visual pronta para consulta e aplicação.</h2>
-            <p className="text-lg text-muted-foreground mb-8">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-serif font-bold mb-4 md:mb-6 leading-snug">Não é um arquivo solto. É uma biblioteca visual pronta para consulta e aplicação.</h2>
+            <p className="text-base sm:text-lg text-muted-foreground mb-6 md:mb-8">
               Você poderá acessar o material digitalmente, consultar por tema e usar as páginas como apoio visual em atendimentos presenciais, online ou atividades guiadas.
             </p>
-            <div className="flex flex-wrap justify-center gap-4 text-sm font-medium">
+            <div className="flex flex-wrap justify-center gap-2 sm:gap-4 text-xs sm:text-sm font-medium">
               {['15 volumes temáticos', '1.500 páginas ilustradas', 'Acesso digital imediato', 'Uso presencial e online', 'PDF de alta qualidade'].map((feature, i) => (
-                <span key={i} className="bg-muted text-muted-foreground px-4 py-2 rounded-full border border-border/50">{feature}</span>
+                <span key={i} className="bg-muted text-muted-foreground px-3 py-1.5 sm:px-4 sm:py-2 rounded-full border border-border/50">{feature}</span>
               ))}
             </div>
           </motion.div>
 
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mb-16"
+            className="text-center mb-10 md:mb-14"
           >
-            <h2 className="text-3xl md:text-4xl font-serif font-bold">Além das 1.500 metáforas, você também recebe:</h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold">Além das 1.500 metáforas, você também recebe:</h2>
           </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 md:gap-8">
             {[
               { num: "01", title: "Guia Rápido de Aplicação das Metáforas em Sessão", desc: "Um material simples para entender como escolher, apresentar e conduzir uma metáfora terapêutica." },
               { num: "02", title: "Roteiro de Perguntas Reflexivas", desc: "Perguntas prontas para aprofundar a conversa depois de apresentar uma metáfora." },
@@ -536,44 +546,44 @@ export default function Home() {
             ].map((bonus, i) => (
               <motion.div 
                 key={i}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="bg-accent/10 border border-accent/20 p-8 rounded-3xl relative overflow-hidden"
+                className="bg-accent/10 border border-accent/20 p-6 sm:p-8 rounded-2xl sm:rounded-3xl relative overflow-hidden"
               >
-                <div className="absolute -right-4 -top-4 text-8xl font-serif font-bold text-accent/10 pointer-events-none select-none">
+                <div className="absolute -right-3 -top-3 text-7xl sm:text-8xl font-serif font-bold text-accent/10 pointer-events-none select-none leading-none">
                   {bonus.num}
                 </div>
-                <div className="bg-accent text-accent-foreground text-xs font-bold uppercase tracking-widest py-1 px-3 rounded-full inline-block mb-6">
+                <div className="bg-accent text-accent-foreground text-xs font-bold uppercase tracking-widest py-1 px-3 rounded-full inline-block mb-4 sm:mb-6">
                   Bônus {bonus.num}
                 </div>
-                <h3 className="text-xl font-bold font-serif mb-4 relative z-10">{bonus.title}</h3>
-                <p className="text-muted-foreground relative z-10">{bonus.desc}</p>
+                <h3 className="text-base sm:text-xl font-bold font-serif mb-3 relative z-10">{bonus.title}</h3>
+                <p className="text-muted-foreground relative z-10 text-sm sm:text-base">{bonus.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 13. OFFER / PRICING & 14. GUARANTEE */}
-      <section className="py-24 px-6 lg:px-8" data-testid="section-offer">
+      {/* 13. OFFER + 14. GUARANTEE */}
+      <section className="py-16 md:py-24 px-5 sm:px-8 lg:px-12" data-testid="section-offer">
         <div className="max-w-4xl mx-auto">
           <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 0, scale: 0.97 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="bg-card rounded-[2.5rem] shadow-xl border border-border p-8 md:p-12 lg:p-16 relative overflow-hidden"
+            className="bg-card rounded-[1.75rem] sm:rounded-[2.5rem] shadow-xl border border-border p-6 sm:p-10 md:p-14 relative overflow-hidden"
           >
-            <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-primary via-secondary to-accent"></div>
+            <div className="absolute top-0 left-0 right-0 h-1.5 sm:h-2 bg-gradient-to-r from-primary via-secondary to-accent"></div>
             
-            <div className="text-center mb-10">
-              <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4">Acesse agora sua biblioteca com 1.500 metáforas terapêuticas ilustradas</h2>
-              <p className="text-lg text-muted-foreground">Tudo o que você precisa para tornar suas sessões mais visuais e profundas.</p>
+            <div className="text-center mb-8 md:mb-10">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-3 md:mb-4 leading-snug">Acesse agora sua biblioteca com 1.500 metáforas terapêuticas ilustradas</h2>
+              <p className="text-base sm:text-lg text-muted-foreground">Tudo o que você precisa para tornar suas sessões mais visuais e profundas.</p>
             </div>
 
-            <div className="bg-muted/30 rounded-2xl p-6 md:p-8 mb-10 border border-border/50">
-              <ul className="space-y-4">
+            <div className="bg-muted/30 rounded-xl sm:rounded-2xl p-5 sm:p-8 mb-8 md:mb-10 border border-border/50">
+              <ul className="space-y-3 sm:space-y-4">
                 {[
                   "1.500 metáforas terapêuticas ilustradas",
                   "15 volumes temáticos",
@@ -583,8 +593,8 @@ export default function Home() {
                   "Acesso vitalício",
                   "3 bônus de aplicação exclusivos"
                 ].map((item, i) => (
-                  <li key={i} className="flex items-center gap-3 text-lg">
-                    <CheckCircle2 className="w-6 h-6 text-primary shrink-0" />
+                  <li key={i} className="flex items-center gap-3 text-base sm:text-lg">
+                    <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6 text-primary shrink-0" />
                     <span className="font-medium">{item}</span>
                   </li>
                 ))}
@@ -592,31 +602,31 @@ export default function Home() {
             </div>
 
             <div className="text-center">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground text-xl px-10 py-8 rounded-full w-full shadow-lg hover:shadow-xl transition-all" data-testid="button-offer-cta">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground text-base sm:text-xl px-8 py-6 sm:px-10 sm:py-8 rounded-full w-full shadow-lg hover:shadow-xl transition-all" data-testid="button-offer-cta">
                 Quero Acessar o Material Agora
               </Button>
-              <div className="flex items-center justify-center gap-4 mt-6 text-sm text-muted-foreground font-medium flex-wrap">
-                <span className="flex items-center gap-1"><ShieldCheck className="w-4 h-4" /> Compra segura</span>
-                <span className="hidden sm:inline">·</span>
+              <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mt-5 text-sm text-muted-foreground font-medium">
+                <span className="flex items-center gap-1.5"><ShieldCheck className="w-4 h-4" /> Compra segura</span>
+                <span className="hidden sm:inline text-border">·</span>
                 <span>Acesso digital</span>
-                <span className="hidden sm:inline">·</span>
+                <span className="hidden sm:inline text-border">·</span>
                 <span>Garantia de satisfação</span>
               </div>
             </div>
           </motion.div>
 
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-16 flex flex-col md:flex-row items-center gap-8 bg-card border border-border rounded-3xl p-8"
+            className="mt-8 sm:mt-12 md:mt-16 flex flex-col sm:flex-row items-center gap-5 sm:gap-8 bg-card border border-border rounded-2xl sm:rounded-3xl p-6 sm:p-8"
           >
-            <div className="w-24 h-24 shrink-0 rounded-full bg-secondary/20 flex items-center justify-center text-secondary border border-secondary/30">
-              <ShieldCheck className="w-12 h-12" />
+            <div className="w-16 h-16 sm:w-20 sm:h-20 shrink-0 rounded-full bg-secondary/20 flex items-center justify-center text-secondary border border-secondary/30">
+              <ShieldCheck className="w-8 h-8 sm:w-10 sm:h-10" />
             </div>
-            <div>
-              <h3 className="text-2xl font-serif font-bold mb-3">Teste o material sem risco</h3>
-              <p className="text-muted-foreground leading-relaxed">
+            <div className="text-center sm:text-left">
+              <h3 className="text-xl sm:text-2xl font-serif font-bold mb-2 sm:mb-3">Teste o material sem risco</h3>
+              <p className="text-muted-foreground leading-relaxed text-sm sm:text-base">
                 Acesse o conteúdo, veja as páginas, explore os módulos e avalie se o material faz sentido para sua prática profissional. Se dentro do prazo de garantia você entender que ele não é para você, basta solicitar o reembolso conforme as condições da plataforma.
               </p>
             </div>
@@ -625,29 +635,29 @@ export default function Home() {
       </section>
 
       {/* 15. NOT FOR EVERYONE & 16. FAQ */}
-      <section className="py-24 bg-muted/30 border-t border-border px-6 lg:px-8" data-testid="section-faq">
-        <div className="max-w-4xl mx-auto space-y-24">
+      <section className="py-16 md:py-24 bg-muted/30 border-t border-border px-5 sm:px-8 lg:px-12" data-testid="section-faq">
+        <div className="max-w-4xl mx-auto space-y-16 md:space-y-24">
           
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="text-center"
           >
-            <h2 className="text-2xl font-serif font-bold mb-6 text-foreground/80">Este material não é para todo mundo</h2>
-            <p className="text-muted-foreground leading-relaxed text-sm md:text-base max-w-3xl mx-auto">
+            <h2 className="text-xl sm:text-2xl font-serif font-bold mb-4 sm:mb-6 text-foreground/80">Este material não é para todo mundo</h2>
+            <p className="text-muted-foreground leading-relaxed text-sm sm:text-base max-w-3xl mx-auto">
               Este material não substitui formação profissional, diagnóstico, psicoterapia ou acompanhamento especializado. Ele também não promete cura, resultado imediato ou transformação sem condução adequada. Ele foi criado como um recurso complementar para profissionais que já conduzem atendimentos, atividades educativas ou processos de desenvolvimento emocional e desejam tornar suas explicações mais visuais, práticas e acessíveis.
             </p>
           </motion.div>
 
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-3xl md:text-4xl font-serif font-bold mb-10 text-center">Perguntas Frequentes</h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-8 md:mb-10 text-center">Perguntas Frequentes</h2>
             
-            <Accordion type="single" collapsible className="w-full bg-card rounded-2xl border border-border px-6 py-2 shadow-sm">
+            <Accordion type="single" collapsible className="w-full bg-card rounded-xl sm:rounded-2xl border border-border px-4 sm:px-6 py-1 sm:py-2 shadow-sm">
               {[
                 { q: "Esse material substitui atendimento psicológico ou formação profissional?", a: "Não. Ele é um recurso complementar de apoio visual, reflexivo e educativo." },
                 { q: "Posso usar em atendimentos online?", a: "Sim. Você pode compartilhar a tela, apresentar a página durante a sessão ou usar a metáfora como base para conversa." },
@@ -659,8 +669,8 @@ export default function Home() {
                 { q: "Preciso criar os exercícios?", a: "Não. Cada página já acompanha um exercício prático." }
               ].map((faq, i) => (
                 <AccordionItem key={i} value={`item-${i}`} data-testid={`faq-item-${i}`}>
-                  <AccordionTrigger className="text-left font-medium hover:text-primary transition-colors text-lg py-5">{faq.q}</AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground text-base leading-relaxed pb-6">
+                  <AccordionTrigger className="text-left font-medium hover:text-primary transition-colors text-sm sm:text-base md:text-lg py-4 sm:py-5 leading-snug">{faq.q}</AccordionTrigger>
+                  <AccordionContent className="text-muted-foreground text-sm sm:text-base leading-relaxed pb-4 sm:pb-6">
                     {faq.a}
                   </AccordionContent>
                 </AccordionItem>
@@ -672,29 +682,33 @@ export default function Home() {
       </section>
 
       {/* 17. EMOTIONAL CLOSE */}
-      <section className="py-24 px-6 lg:px-8 bg-primary text-primary-foreground text-center" data-testid="section-close">
+      <section className="py-16 md:py-24 px-5 sm:px-8 lg:px-12 bg-primary text-primary-foreground text-center" data-testid="section-close">
         <motion.div 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="max-w-4xl mx-auto"
         >
-          <h2 className="text-3xl md:text-5xl font-serif font-bold mb-8 leading-tight">
+          <h2 className="text-2xl sm:text-3xl md:text-5xl font-serif font-bold mb-6 sm:mb-8 leading-snug">
             Quando a pessoa entende o que sente, a mudança começa a ficar possível.
           </h2>
-          <p className="text-xl text-primary-foreground/90 leading-relaxed mb-12 max-w-3xl mx-auto font-light">
+          <p className="text-base sm:text-xl text-primary-foreground/90 leading-relaxed mb-8 sm:mb-12 max-w-3xl mx-auto font-light">
             Uma boa metáfora pode transformar uma emoção confusa em uma imagem clara. Pode abrir uma conversa difícil. Pode ajudar o paciente, aluno ou participante a enxergar algo que antes parecia impossível de explicar. Com as 1.500 Metáforas Terapêuticas Ilustradas, você terá uma biblioteca pronta para apoiar esse processo com mais clareza, sensibilidade e prática.
           </p>
-          <Button size="lg" className="bg-white text-primary hover:bg-white/90 text-xl px-12 py-8 rounded-full shadow-xl hover:shadow-2xl transition-all" data-testid="button-final-cta">
+          <Button
+            size="lg"
+            className="bg-white text-primary hover:bg-white/90 text-base sm:text-xl px-8 py-6 sm:px-12 sm:py-8 rounded-full w-full sm:w-auto shadow-xl hover:shadow-2xl transition-all"
+            data-testid="button-final-cta"
+          >
             Quero Acessar as 1.500 Metáforas Agora
           </Button>
         </motion.div>
       </section>
 
       {/* FOOTER */}
-      <footer className="py-12 text-center text-sm text-muted-foreground border-t border-border bg-card">
-        <p className="mb-2">1.500 Metáforas Terapêuticas Ilustradas</p>
-        <p>© {new Date().getFullYear()} - Todos os direitos reservados.</p>
+      <footer className="py-10 md:py-12 text-center text-xs sm:text-sm text-muted-foreground border-t border-border bg-card">
+        <p className="mb-1.5">1.500 Metáforas Terapêuticas Ilustradas</p>
+        <p>© {new Date().getFullYear()} — Todos os direitos reservados.</p>
       </footer>
     </div>
   );

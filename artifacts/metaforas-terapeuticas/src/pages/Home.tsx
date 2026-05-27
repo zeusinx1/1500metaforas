@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import heroImage from "@assets/image_1779916666823.png";
 import problemImage from "@assets/image_1779918194029.png";
-import mechanismImage from "@assets/image_1779918213886.png";
+import mechanismImage from "@assets/image_1779919073669.png";
 import sample1 from "@assets/image_1779918372561.png";
 import sample2 from "@assets/image_1779918385064.png";
 import sample3 from "@assets/image_1779918417939.png";

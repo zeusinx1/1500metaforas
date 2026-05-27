@@ -13,6 +13,11 @@ import vol7 from "@assets/image_1779919383629.png";
 import vol8 from "@assets/image_1779919401465.png";
 import vol9 from "@assets/image_1779919414922.png";
 import vol10 from "@assets/image_1779919431226.png";
+import vol11 from "@assets/image_1779919614055.png";
+import vol12 from "@assets/image_1779919621925.png";
+import vol13 from "@assets/image_1779919629254.png";
+import vol14 from "@assets/image_1779919640777.png";
+import vol15 from "@assets/image_1779919650779.png";
 import sample1 from "@assets/image_1779918372561.png";
 import sample2 from "@assets/image_1779918385064.png";
 import sample3 from "@assets/image_1779918417939.png";
@@ -488,11 +493,11 @@ export default function Home() {
               { title: "Esperança e Propósito", img: vol8 },
               { title: "Coragem e Superação", img: vol9 },
               { title: "Aceitação e Paz Interior", img: vol10 },
-              { title: "Identidade e Autenticidade", img: null },
-              { title: "Limites e Assertividade", img: null },
-              { title: "Relacionamentos e Conexões", img: null },
-              { title: "Autocuidado e Prioridades", img: null },
-              { title: "Perdão e Ressignificação", img: null },
+              { title: "Identidade e Autenticidade", img: vol11 },
+              { title: "Limites e Assertividade", img: vol12 },
+              { title: "Relacionamentos e Conexões", img: vol13 },
+              { title: "Autocuidado e Prioridades", img: vol14 },
+              { title: "Perdão e Ressignificação", img: vol15 },
             ].map((vol, i) => (
               <motion.div 
                 key={i}

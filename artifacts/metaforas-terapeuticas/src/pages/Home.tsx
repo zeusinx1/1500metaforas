@@ -631,14 +631,14 @@ export default function Home() {
             <p className="text-base sm:text-lg text-muted-foreground">Acesso digital imediato após a compra.</p>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+          <div className="grid grid-cols-2 gap-3 sm:gap-6">
             {/* CARD BÁSICO */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.05 }}
-              className="bg-card rounded-2xl sm:rounded-3xl border border-border shadow-md p-6 sm:p-8 flex flex-col"
+              className="bg-card rounded-xl sm:rounded-3xl border border-border shadow-md p-4 sm:p-8 flex flex-col"
             >
               <div className="mb-5">
                 <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">Plano Básico</span>
@@ -673,7 +673,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.12 }}
-              className="bg-primary/5 rounded-2xl sm:rounded-3xl border-2 border-primary shadow-xl p-6 sm:p-8 flex flex-col relative overflow-hidden"
+              className="bg-primary/5 rounded-xl sm:rounded-3xl border-2 border-primary shadow-xl p-4 sm:p-8 flex flex-col relative overflow-hidden"
             >
               <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary via-secondary to-accent"></div>
               <div className="absolute top-4 right-4 bg-secondary text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">

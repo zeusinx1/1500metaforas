@@ -45,59 +45,56 @@ export default function Home() {
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden font-sans selection:bg-primary selection:text-white">
 
       {/* 1. HERO */}
-      <section className="relative pt-14 pb-14 md:pt-28 md:pb-24 px-5 sm:px-8 lg:px-12 max-w-7xl mx-auto" data-testid="section-hero">
-        <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
-          <motion.div 
-            className="w-full lg:w-1/2 flex flex-col items-center text-center lg:items-start lg:text-left"
-            initial="hidden"
-            animate="show"
-            variants={staggerContainer}
-          >
-            <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary/15 text-secondary-foreground text-xs sm:text-sm font-medium mb-5">
-              <Sparkles className="w-3.5 h-3.5 shrink-0" />
-              <span>Biblioteca Premium de Metáforas</span>
-            </motion.div>
-
-            <motion.h1 variants={fadeIn} className="text-[1.75rem] sm:text-4xl md:text-5xl lg:text-[3.25rem] font-serif font-bold text-foreground leading-[1.15] mb-5 tracking-tight">
-              1.500 Metáforas Terapêuticas Ilustradas Para Transformar Emoções Difíceis em Clareza, Reflexão e Ação Dentro da Sessão
-            </motion.h1>
-
-            <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground mb-7 leading-relaxed max-w-xl">
-              Use páginas ilustradas com história, moral terapêutica e exercício prático para tornar suas sessões mais claras, profundas e memoráveis.
-            </motion.p>
-
-            <motion.div variants={fadeIn} className="flex flex-col items-center lg:items-start gap-3 w-full">
-              <Button
-                size="lg"
-                className="bg-primary hover:bg-primary/90 text-primary-foreground text-base sm:text-lg px-6 py-5 sm:px-8 sm:py-6 rounded-full w-full sm:w-auto shadow-lg hover:shadow-xl transition-all"
-                data-testid="button-hero-cta"
-              >
-                Quero Acessar as 1.500 Metáforas Ilustradas
-              </Button>
-
-              <div className="flex flex-wrap justify-center lg:justify-start gap-x-4 gap-y-1 text-sm text-muted-foreground mt-1" data-testid="text-hero-microcopy">
-                <span className="flex items-center gap-1"><CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> Acesso digital imediato</span>
-                <span className="flex items-center gap-1"><FileText className="w-4 h-4 text-primary shrink-0" /> Material em PDF</span>
-                <span className="flex items-center gap-1"><CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> Uso presencial ou online</span>
-              </div>
-            </motion.div>
+      <section className="relative pt-14 pb-14 md:pt-28 md:pb-24 px-5 sm:px-8 lg:px-12 max-w-4xl mx-auto" data-testid="section-hero">
+        <motion.div 
+          className="flex flex-col items-center text-center"
+          initial="hidden"
+          animate="show"
+          variants={staggerContainer}
+        >
+          <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary/15 text-secondary-foreground text-xs sm:text-sm font-medium mb-5">
+            <Sparkles className="w-3.5 h-3.5 shrink-0" />
+            <span>Biblioteca Premium de Metáforas</span>
           </motion.div>
 
-          <motion.div 
-            className="w-full lg:w-1/2 relative"
+          <motion.h1 variants={fadeIn} className="text-[1.75rem] sm:text-4xl md:text-5xl font-serif font-bold text-foreground leading-[1.15] mb-5 tracking-tight">
+            1.500 Metáforas Terapêuticas Ilustradas Para Transformar Emoções Difíceis em Clareza, Reflexão e Ação Dentro da Sessão
+          </motion.h1>
+
+          <motion.p variants={fadeIn} className="text-base sm:text-lg text-muted-foreground mb-8 leading-relaxed max-w-2xl">
+            Use páginas ilustradas com história, moral terapêutica e exercício prático para tornar suas sessões mais claras, profundas e memoráveis.
+          </motion.p>
+
+          <motion.div
+            className="w-full relative mb-8"
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent rounded-2xl sm:rounded-3xl -rotate-2 transform scale-105 -z-10"></div>
             <img 
               src={heroImage} 
               alt="Coleção completa de 1.500 Metáforas Terapêuticas Ilustradas em 15 volumes" 
-              className="w-full aspect-[4/3] object-cover rounded-2xl sm:rounded-3xl shadow-2xl border border-border/50"
+              className="w-full rounded-2xl sm:rounded-3xl shadow-2xl border border-border/50 object-cover"
               data-testid="img-hero-mockup"
             />
           </motion.div>
-        </div>
+
+          <motion.div variants={fadeIn} className="flex flex-col items-center gap-3 w-full">
+            <Button
+              size="lg"
+              className="bg-primary hover:bg-primary/90 text-primary-foreground text-base sm:text-lg px-6 py-5 sm:px-8 sm:py-6 rounded-full w-full sm:w-auto shadow-lg hover:shadow-xl transition-all"
+              data-testid="button-hero-cta"
+            >
+              Quero Acessar as 1.500 Metáforas Ilustradas
+            </Button>
+
+            <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-sm text-muted-foreground mt-1" data-testid="text-hero-microcopy">
+              <span className="flex items-center gap-1"><CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> Acesso digital imediato</span>
+              <span className="flex items-center gap-1"><FileText className="w-4 h-4 text-primary shrink-0" /> Material em PDF</span>
+              <span className="flex items-center gap-1"><CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> Uso presencial ou online</span>
+            </div>
+          </motion.div>
+        </motion.div>
       </section>
 
       {/* 2. PROBLEM */}

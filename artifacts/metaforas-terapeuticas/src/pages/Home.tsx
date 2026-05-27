@@ -934,7 +934,7 @@ export default function Home() {
               {/* CTA buttons */}
               <div className="space-y-3">
                 <Button size="lg" className="w-full rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold shadow-lg text-sm sm:text-base" asChild>
-                  <a href="https://pay.wiapy.com/" target="_blank" rel="noopener noreferrer">Sim, quero o Premium por R$27,90</a>
+                  <a href="https://pay.wiapy.com/XoYnDtoLT1" target="_blank" rel="noopener noreferrer">Sim, quero o Premium por R$27,90</a>
                 </Button>
                 <a
                   href="https://pay.wiapy.com/RYVmWQTqN4"

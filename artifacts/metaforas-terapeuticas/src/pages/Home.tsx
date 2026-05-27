@@ -333,6 +333,61 @@ export default function Home() {
         </div>
       </section>
 
+      {/* TESTIMONIALS */}
+      <section className="py-16 md:py-24 bg-muted/30 border-y border-border px-5 sm:px-8 lg:px-12" data-testid="section-testimonials">
+        <div className="max-w-5xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-10 md:mb-14"
+          >
+            <p className="text-xs font-semibold uppercase tracking-widest text-secondary mb-3">O que dizem os profissionais</p>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold">Quem já usa transforma as sessões</h2>
+          </motion.div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+            {[
+              {
+                quote: "As metáforas mudaram a forma como trabalho com adolescentes. Eles se identificam imediatamente com as histórias e as reflexões abrem diálogos que antes levavam meses.",
+                name: "Camila R.",
+                role: "Psicóloga clínica • São Paulo"
+              },
+              {
+                quote: "Uso o material há três meses e cada volume me dá exatamente o que preciso para finalizar a sessão com clareza. A qualidade das ilustrações e dos exercícios é surpreendente.",
+                name: "Thiago M.",
+                role: "Terapeuta familiar • Belo Horizonte"
+              },
+              {
+                quote: "Trabalho com grupos de desenvolvimento humano e as metáforas funcionam perfeitamente para criar conexão entre os participantes. Recomendo para qualquer profissional da área.",
+                name: "Fernanda L.",
+                role: "Coach e facilitadora • Curitiba"
+              }
+            ].map((t, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-card rounded-2xl border border-border p-6 sm:p-7 flex flex-col gap-5 shadow-sm"
+              >
+                <div className="flex gap-0.5">
+                  {[...Array(5)].map((_, s) => (
+                    <svg key={s} className="w-4 h-4 text-accent fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  ))}
+                </div>
+                <p className="text-sm sm:text-base text-foreground/80 leading-relaxed flex-grow">"{t.quote}"</p>
+                <div>
+                  <p className="font-semibold text-sm text-foreground">{t.name}</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">{t.role}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 6. FOR WHOM */}
       <section className="py-16 md:py-24 bg-primary text-primary-foreground px-5 sm:px-8 lg:px-12" data-testid="section-for-whom">
         <div className="max-w-6xl mx-auto">

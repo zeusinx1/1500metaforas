@@ -3,6 +3,12 @@ import { motion } from "framer-motion";
 import heroImage from "@assets/image_1779916666823.png";
 import problemImage from "@assets/image_1779918194029.png";
 import mechanismImage from "@assets/image_1779918213886.png";
+import sample1 from "@assets/image_1779918372561.png";
+import sample2 from "@assets/image_1779918385064.png";
+import sample3 from "@assets/image_1779918417939.png";
+import sample4 from "@assets/image_1779918428704.png";
+import sample5 from "@assets/image_1779918481549.png";
+import sample6 from "@assets/image_1779918495293.png";
 import { 
   Accordion, 
   AccordionContent, 
@@ -281,12 +287,12 @@ export default function Home() {
 
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
           {[
-            { img: "sample-1.png", theme: "Ansiedade", desc: "História curta para gerar identificação" },
-            { img: "sample-2.png", theme: "Raiva", desc: "Moral terapêutica para estimular reflexão" },
-            { img: "sample-3.png", theme: "Autoestima", desc: "Exercício guiado para aprofundar o insight" },
-            { img: "sample-1.png", theme: "Limites", desc: "História visual para facilitar o diálogo" },
-            { img: "sample-2.png", theme: "Tristeza", desc: "Aplicação prática para uso em sessão" },
-            { img: "sample-3.png", theme: "Autocuidado", desc: "Reflexão guiada passo a passo" }
+            { img: sample1, theme: "Ansiedade", desc: "História curta para gerar identificação" },
+            { img: sample2, theme: "Raiva", desc: "Moral terapêutica para estimular reflexão" },
+            { img: sample3, theme: "Autoestima", desc: "Exercício guiado para aprofundar o insight" },
+            { img: sample4, theme: "Limites", desc: "História visual para facilitar o diálogo" },
+            { img: sample5, theme: "Tristeza", desc: "Aplicação prática para uso em sessão" },
+            { img: sample6, theme: "Autocuidado", desc: "Reflexão guiada passo a passo" }
           ].map((card, i) => (
             <motion.div 
               key={i}
@@ -297,7 +303,7 @@ export default function Home() {
             >
               <Card className="overflow-hidden border-border/60 hover:shadow-lg transition-shadow bg-card h-full flex flex-col">
                 <div className="aspect-square relative overflow-hidden bg-muted/20">
-                  <img src={`/images/${card.img}`} alt={`Exemplo sobre ${card.theme}`} className="w-full h-full object-cover transition-transform hover:scale-105 duration-700" />
+                  <img src={card.img} alt={`Exemplo sobre ${card.theme}`} className="w-full h-full object-cover transition-transform hover:scale-105 duration-700" />
                   <div className="absolute top-2 right-2 sm:top-4 sm:right-4 bg-background/90 backdrop-blur text-foreground px-2 py-0.5 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-semibold uppercase tracking-wider">
                     {card.theme}
                   </div>

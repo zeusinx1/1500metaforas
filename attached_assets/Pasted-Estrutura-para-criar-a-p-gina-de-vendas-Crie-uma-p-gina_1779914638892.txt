@@ -1,0 +1,465 @@
+Estrutura para criar a página de vendas
+
+Crie uma página de vendas para o produto:
+
+1.500 Metáforas Terapêuticas Ilustradas
+
+O produto é uma biblioteca digital em PDF com metáforas terapêuticas ilustradas, organizadas por temas emocionais e demandas terapêuticas. Cada página contém uma metáfora com ilustração, história, moral terapêutica, aplicação prática e exercício guiado.
+
+A página deve ser modelada estrategicamente em páginas de vendas de produtos digitais similares, mas sem copiar textos, nomes, promessas ou estrutura literal de concorrentes. O objetivo é criar uma página própria, profissional, persuasiva e visualmente forte.
+
+1. Primeira dobra / Hero Section
+Objetivo da seção
+
+Capturar atenção, explicar rapidamente o produto, mostrar o benefício principal e apresentar o mockup principal.
+
+Headline
+
+1.500 Metáforas Terapêuticas Ilustradas Para Transformar Emoções Difíceis em Clareza, Reflexão e Ação Dentro da Sessão
+
+Subheadline
+
+Use páginas ilustradas com história, moral terapêutica e exercício prático para tornar suas sessões mais claras, profundas e memoráveis.
+
+Elementos visuais
+
+Inserir um mockup principal premium do produto.
+
+O mockup deve mostrar:
+
+capa principal do produto;
+coleção com 15 volumes;
+algumas páginas internas saindo ou abertas;
+visual limpo, profissional e terapêutico;
+fundo branco ou tons suaves.
+CTA principal
+
+Quero Acessar as 1.500 Metáforas Ilustradas
+
+Microcopy abaixo do botão
+
+Acesso digital imediato · Material em PDF · Uso em sessões presenciais ou online
+
+2. Seção de problema
+Título sugerido
+
+Quando a emoção é difícil demais para explicar, a sessão pode travar.
+
+Objetivo
+
+Mostrar que o profissional muitas vezes precisa lidar com pacientes, alunos ou participantes que sentem algo, mas não conseguem colocar em palavras.
+
+Texto base
+
+Muitas pessoas sabem que estão sentindo algo intenso, mas não conseguem transformar aquilo em palavras. A raiva vira silêncio. A ansiedade vira confusão. A tristeza vira bloqueio. A frustração aparece como resistência.
+
+Nesses momentos, o profissional precisa de um recurso que ajude a pessoa a enxergar o que sente sem se sentir pressionada, julgada ou exposta.
+
+Pontos de identificação
+
+Usar bullets como:
+
+Quando o paciente diz: “não sei explicar”.
+Quando a criança ou adolescente não consegue nomear a emoção.
+Quando a conversa fica abstrata demais.
+Quando o profissional precisa de um exemplo simples para gerar reflexão.
+Quando falta um exercício prático para fechar a sessão com clareza.
+3. Seção Big Idea
+Título sugerido
+
+Uma imagem terapêutica pode abrir caminhos que a explicação sozinha não alcança.
+
+Objetivo
+
+Explicar a grande ideia por trás da oferta.
+
+Texto base
+
+A maioria das pessoas não trava porque não quer mudar. Muitas vezes, elas travam porque ainda não conseguem transformar o que sentem em algo claro, visível e compreensível.
+
+Por isso, as metáforas ilustradas funcionam como uma ponte: elas tornam emoções abstratas mais simples de observar, conversar e transformar em ação prática.
+
+Frase forte
+
+Quando a emoção é confusa demais para ser explicada em palavras, uma imagem terapêutica pode abrir o caminho para o insight.
+
+4. Seção do mecanismo único
+Nome do mecanismo
+
+Método Ponte Visual Terapêutica
+
+Título sugerido
+
+Conheça o Método Ponte Visual Terapêutica
+
+Objetivo
+
+Mostrar que o produto não é apenas uma coleção de metáforas bonitas, mas uma estrutura de aplicação em sessão.
+
+Texto base
+
+O Método Ponte Visual Terapêutica foi criado para ajudar profissionais a conduzirem reflexões emocionais de forma mais clara, visual e aplicável.
+
+Cada página funciona como uma ponte entre:
+
+emoção difícil → imagem compreensível → reflexão guiada → exercício prático
+
+Explicação em 4 partes
+
+1. História visual
+A metáfora apresenta uma situação simples e simbólica, facilitando a identificação sem confronto direto.
+
+2. Moral terapêutica
+A mensagem ajuda a organizar o insight e transformar a história em reflexão emocional.
+
+3. Aplicação prática
+O profissional entende em que tipo de demanda aquela metáfora pode ser usada.
+
+4. Exercício guiado
+A reflexão se transforma em uma pergunta, tarefa ou ação prática para usar na sessão ou depois dela.
+
+Elemento visual
+
+Inserir uma página real ampliada do produto com marcações/setas apontando:
+
+ilustração;
+história;
+moral terapêutica;
+aplicação;
+exercício prático.
+5. Seção de páginas reais
+Título sugerido
+
+Veja por dentro das metáforas terapêuticas ilustradas
+
+Objetivo
+
+Provar visualmente que o produto existe, tem qualidade e é aplicável.
+
+Texto base
+
+Cada página foi pensada para ser simples, visual e prática, permitindo que o profissional use a metáfora como apoio em sessões, atividades, grupos ou processos de educação emocional.
+
+Elementos visuais
+
+Inserir uma grade ou carrossel com 6 a 10 páginas reais do material.
+
+Sugestões de páginas para mostrar:
+
+uma metáfora sobre raiva;
+uma sobre ansiedade;
+uma sobre autoestima;
+uma sobre limites;
+uma sobre medo;
+uma sobre tristeza;
+uma sobre relacionamentos;
+uma sobre autocuidado.
+Legendas curtas
+
+Usar legendas como:
+
+História curta para gerar identificação.
+Moral terapêutica para estimular reflexão.
+Exercício prático para aplicar em sessão.
+Visual limpo para uso presencial ou online.
+6. Seção “Para quem é”
+Título sugerido
+
+Criado para profissionais que trabalham com emoções, comportamento e desenvolvimento humano
+
+Público principal
+
+O produto deve ser posicionado especificamente para:
+
+psicólogos e terapeutas;
+psicopedagogos e educadores emocionais.
+Bloco 1
+
+Para psicólogos e terapeutas
+
+Use as metáforas como apoio visual em sessões individuais ou em grupo, ajudando o paciente a compreender emoções, padrões, conflitos internos, limites, perdas, ansiedade, autoestima e relações de forma mais clara e menos defensiva.
+
+Bloco 2
+
+Para psicopedagogos e educadores emocionais
+
+Use as histórias ilustradas para trabalhar sentimentos, comportamento, convivência, autorregulação, frustração, empatia e comunicação emocional de forma mais didática, acessível e participativa.
+
+Frase final
+
+Se você trabalha ajudando pessoas a entenderem melhor o que sentem, este material foi criado para transformar emoções difíceis em imagens simples, conversas profundas e exercícios práticos.
+
+7. Seção de benefícios
+Título sugerido
+
+Com este material, você poderá conduzir sessões e atividades com mais clareza, profundidade e praticidade
+
+Benefícios principais
+
+Facilitar conversas difíceis
+Use histórias visuais para abrir diálogos sobre emoções que muitas pessoas têm dificuldade de explicar.
+
+Reduzir resistência emocional
+A metáfora permite que a pessoa se reconheça na história sem se sentir diretamente confrontada.
+
+Tornar a reflexão mais memorável
+Imagens e histórias são mais fáceis de lembrar do que explicações abstratas.
+
+Economizar tempo de preparação
+Tenha páginas prontas para consultar e usar, sem precisar criar exemplos e exercícios do zero.
+
+Levar a sessão para a prática
+Cada metáfora acompanha exercício para transformar insight em ação.
+
+Usar em diferentes contextos
+Aplique em sessões presenciais, online, grupos, oficinas, atividades escolares e educação emocional.
+
+8. Seção “O que você recebe”
+Título sugerido
+
+O que está incluído no 1.500 Metáforas Terapêuticas Ilustradas
+
+Texto base
+
+Você recebe uma biblioteca digital organizada em 15 volumes temáticos, com 100 metáforas por volume, totalizando 1.500 metáforas terapêuticas ilustradas.
+
+Cada metáfora contém:
+
+título da metáfora;
+ilustração;
+história curta;
+moral terapêutica;
+aplicação prática;
+exercício guiado.
+Elemento visual
+
+Inserir mockup dos 15 volumes.
+
+O visual deve mostrar:
+
+coleção de volumes lado a lado;
+capas dos módulos;
+algumas páginas abertas;
+sensação de biblioteca premium.
+9. Seção dos 15 módulos
+Título sugerido
+
+15 volumes organizados por emoções e demandas terapêuticas
+
+Lista dos módulos
+Raiva e Frustração
+Medo e Insegurança
+Tristeza e Perdas
+Alegria e Gratidão
+Amor e Autoestima
+Culpa e Arrependimento
+Ansiedade e Preocupações
+Esperança e Propósito
+Coragem e Superação
+Aceitação e Paz Interior
+Identidade e Autenticidade
+Limites e Assertividade
+Relacionamentos e Conexões
+Autocuidado e Prioridades
+Perdão e Ressignificação
+Elemento visual
+
+Usar cards visuais, ícones suaves ou miniaturas dos volumes.
+
+10. Seção “Como usar na prática”
+Título sugerido
+
+Como usar as metáforas nas suas sessões ou atividades
+
+Passo a passo
+
+1. Escolha o tema emocional
+Selecione o volume mais alinhado à demanda: raiva, ansiedade, medo, autoestima, limites ou outro tema.
+
+2. Apresente a metáfora
+Leia a história ou mostre a página ilustrada para a pessoa.
+
+3. Conduza a reflexão
+Use a moral terapêutica para abrir uma conversa mais profunda.
+
+4. Aplique o exercício
+Finalize com uma pergunta ou atividade prática para transformar o insight em ação.
+
+Elemento visual
+
+Inserir imagem de uma página real em tablet, notebook ou folha impressa.
+
+11. Seção de prova visual / tangibilização
+Título sugerido
+
+Não é um arquivo solto. É uma biblioteca visual pronta para consulta e aplicação.
+
+Objetivo
+
+Mostrar que o produto é robusto, organizado e fácil de usar.
+
+Elementos visuais
+
+Inserir:
+
+mockup de pasta com volumes;
+páginas abertas;
+exemplos de sumário;
+exemplos de metáforas;
+visual de PDF no tablet;
+material impresso em mesa.
+Texto base
+
+Você poderá acessar o material digitalmente, consultar por tema e usar as páginas como apoio visual em atendimentos presenciais, online ou atividades guiadas.
+
+12. Seção de bônus
+Título sugerido
+
+Além das 1.500 metáforas, você também recebe:
+
+Bônus 1
+
+Guia Rápido de Aplicação das Metáforas em Sessão
+Um material simples para entender como escolher, apresentar e conduzir uma metáfora terapêutica.
+
+Bônus 2
+
+Roteiro de Perguntas Reflexivas
+Perguntas prontas para aprofundar a conversa depois de apresentar uma metáfora.
+
+Bônus 3
+
+Checklist de Escolha da Metáfora Ideal
+Uma ferramenta para ajudar o profissional a escolher a metáfora mais adequada conforme a demanda emocional.
+
+Observação: esses bônus devem ser criados de verdade, mesmo que sejam PDFs simples.
+
+13. Seção de oferta
+Título sugerido
+
+Acesse agora sua biblioteca com 1.500 metáforas terapêuticas ilustradas
+
+Resumo da oferta
+
+Você recebe:
+
+1.500 metáforas terapêuticas ilustradas;
+15 volumes temáticos;
+páginas com história, moral, aplicação e exercício;
+material em PDF;
+uso presencial ou online;
+acesso vitalício;
+bônus de aplicação.
+CTA
+
+Quero Acessar o Material Agora
+
+Microcopy
+
+Compra segura · Acesso digital · Garantia de satisfação
+
+Elemento visual
+
+Inserir mockup final pequeno ao lado do preço.
+
+14. Seção de garantia
+Título sugerido
+
+Teste o material sem risco
+
+Texto base
+
+Acesse o conteúdo, veja as páginas, explore os módulos e avalie se o material faz sentido para sua prática profissional. Se dentro do prazo de garantia você entender que ele não é para você, basta solicitar o reembolso conforme as condições da plataforma.
+
+15. Seção “Para quem não é”
+Título sugerido
+
+Este material não é para todo mundo
+
+Texto base
+
+Este material não substitui formação profissional, diagnóstico, psicoterapia ou acompanhamento especializado. Ele também não promete cura, resultado imediato ou transformação sem condução adequada.
+
+Ele foi criado como um recurso complementar para profissionais que já conduzem atendimentos, atividades educativas ou processos de desenvolvimento emocional e desejam tornar suas explicações mais visuais, práticas e acessíveis.
+
+16. FAQ / Quebra de objeções
+Perguntas e respostas
+
+Esse material substitui atendimento psicológico ou formação profissional?
+Não. Ele é um recurso complementar de apoio visual, reflexivo e educativo.
+
+Posso usar em atendimentos online?
+Sim. Você pode compartilhar a tela, apresentar a página durante a sessão ou usar a metáfora como base para conversa.
+
+Posso imprimir as páginas?
+Sim, desde que seja para uso próprio em seus atendimentos ou atividades.
+
+Serve para crianças e adolescentes?
+Sim. Muitas metáforas podem ser adaptadas para crianças, adolescentes e adultos, especialmente em contextos de educação emocional, psicopedagogia e desenvolvimento emocional.
+
+É indicado apenas para psicólogos?
+Não. O material foi pensado principalmente para psicólogos, terapeutas, psicopedagogos e educadores emocionais.
+
+Como recebo o material?
+O acesso é digital, em PDF, liberado após a confirmação da compra.
+
+As metáforas vêm organizadas por tema?
+Sim. O conteúdo é dividido em 15 volumes temáticos, facilitando a escolha da metáfora conforme a demanda.
+
+Preciso criar os exercícios?
+Não. Cada página já acompanha um exercício prático.
+
+17. Fechamento emocional
+Título sugerido
+
+Quando a pessoa entende o que sente, a mudança começa a ficar possível.
+
+Texto base
+
+Uma boa metáfora pode transformar uma emoção confusa em uma imagem clara. Pode abrir uma conversa difícil. Pode ajudar o paciente, aluno ou participante a enxergar algo que antes parecia impossível de explicar.
+
+Com as 1.500 Metáforas Terapêuticas Ilustradas, você terá uma biblioteca pronta para apoiar esse processo com mais clareza, sensibilidade e prática.
+
+CTA final
+
+Quero Acessar as 1.500 Metáforas Agora
+
+Ordem recomendada dos elementos visuais
+
+Use os visuais nesta ordem:
+
+Hero: mockup principal da coleção.
+Mecanismo: uma página real ampliada com marcações.
+Páginas reais: grade ou carrossel com 6 a 10 páginas internas.
+O que você recebe: mockup dos 15 volumes.
+Como usar: página real em tablet, notebook ou folha impressa.
+Oferta: mockup final pequeno ao lado do preço.
+Estilo visual recomendado
+
+A página deve transmitir:
+
+clareza;
+acolhimento;
+profissionalismo;
+autoridade;
+leveza visual;
+sensação de produto premium.
+Paleta sugerida
+fundo branco ou bege muito claro;
+preto/cinza escuro para textos;
+tons suaves de verde, azul ou areia;
+pequenos detalhes em dourado suave ou terracota, se fizer sentido.
+Direção visual
+design limpo;
+bastante espaço em branco;
+imagens grandes do produto;
+seções bem separadas;
+ícones simples;
+mockups realistas;
+botões visíveis;
+linguagem profissional, mas acessível.
+Observação importante para a outra IA
+
+A página não deve prometer cura, resultado garantido, substituição de terapia, diagnóstico ou formação profissional.
+
+A comunicação deve posicionar o produto como um recurso complementar de apoio visual, reflexivo e prático para psicólogos, terapeutas, psicopedagogos e educadores emocionais.

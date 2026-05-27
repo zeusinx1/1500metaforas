@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "HXE6gI8y1q24B4K1bQoUc"
+uri = "file://artifacts/metaforas-terapeuticas/public/images/hero-mockup.png"
+type = "image"
+title = "Open therapeutic book mockup"
+
+[[generated]]
+id = "jwDY0HH514NCVNfZnOBmL"
+uri = "file://artifacts/metaforas-terapeuticas/public/images/mechanism.png"
+type = "image"
+title = "Visual bridge metaphor illustration"
+
+[[generated]]
+id = "kDiQoad93aUa-e-KnheFr"
+uri = "file://artifacts/metaforas-terapeuticas/public/images/sample-1.png"
+type = "image"
+title = "Peaceful garden watercolor"
+
+[[generated]]
+id = "G0aHLGIe3OskhbJec9R6Z"
+uri = "file://artifacts/metaforas-terapeuticas/public/images/sample-2.png"
+type = "image"
+title = "Untangling knot watercolor"
+
+[[generated]]
+id = "b84R_cNeBr4fgKU5v-lDT"
+uri = "file://artifacts/metaforas-terapeuticas/public/images/sample-3.png"
+type = "image"
+title = "Sprout growing watercolor"
+
+[[generated]]
+id = "9N_3Y3YzgR80o9nAbD0iy"
+uri = "file://artifacts/metaforas-terapeuticas/public/images/collection.png"
+type = "image"
+title = "15 book volumes collection"

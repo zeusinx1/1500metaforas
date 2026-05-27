@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "1.500 Metáforas Terapêuticas Ilustradas"
+version = "1.0.0"
+id = "artifacts/metaforas-terapeuticas"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24143
+
+[services.development]
+run = "pnpm --filter @workspace/metaforas-terapeuticas run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/metaforas-terapeuticas", "run", "build" ]
+publicDir = "artifacts/metaforas-terapeuticas/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24143"
+BASE_PATH = "/"

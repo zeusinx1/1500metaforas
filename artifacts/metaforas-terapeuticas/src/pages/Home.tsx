@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import heroImage from "@assets/image_1779916666823.png";
-import problemImage from "@assets/image_1779919174498.png";
-import mechanismImage from "@assets/image_1779919073669.png";
+import heroImage from "@assets/img01_1779926552783.webp";
+import problemImage from "@assets/img02_1779926552782.webp";
+import mechanismImage from "@assets/img03_1779926552782.webp";
 import vol1 from "@assets/img11_1779926400334.webp";
 import vol2 from "@assets/img12_1779926400332.webp";
 import vol3 from "@assets/img13_1779926400330.webp";
@@ -23,8 +23,8 @@ import sample1 from "@assets/img08_1779926400335.webp";
 import sample2 from "@assets/img09_1779926400335.webp";
 import sample3 from "@assets/img06_1779926400336.webp";
 import sample4 from "@assets/img07_1779926400337.webp";
-import sample5 from "@assets/img08_1779926400335.webp";
-import sample6 from "@assets/img09_1779926400335.webp";
+import sample5 from "@assets/img_04_1779926552781.webp";
+import sample6 from "@assets/img05_1779926552781.webp";
 import { 
   Accordion, 
   AccordionContent, 
